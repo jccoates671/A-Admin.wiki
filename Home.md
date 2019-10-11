@@ -1,4 +1,3 @@
-![](https://imgur.com/rQvryW7)
 ### Welcome to the A-Admin wiki!
 
 ***
